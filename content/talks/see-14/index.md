@@ -25,3 +25,9 @@ It would be great to revisit how this is configured and allow dynamic negotiatio
 **On the social side:** familiar faces and new ones. I tried to learn the traditional dance, Kolo (total fail 🫠 from my part, maybe next time). It is always crazy how a conversation that starts with "nice presentation, I wonder if you looked at ..." extends to completely unpredictable topics.
 
 Although it was just a few days, Belgrade is a very nice city ☺️. Check out the sunset ☀️ and the images below.
+
+## Resources
+
+- **Event:** [SEE 14 Talk Programme](https://pretalx.ripe.net/see-14/talk/3PHMTW/)
+- **Video:** [Watch on YouTube](https://youtu.be/r3W6l46nlY0?list=PLLS1GmjPLtZYhcflAajMMpqmNpNTC19sb&t=4074)
+- **Related Research:** [BGP Maximum-Prefix Limits: The Circuit Breaker That Cried Wolf](/projects/bgp-max-prefix/)
