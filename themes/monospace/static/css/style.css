@@ -311,14 +311,23 @@ a:hover {
 
 .teaser-image {
   width: 80%;
+  max-width: 100%;
+  height: auto;
   margin: calc(var(--line-height) * 2) 0;
 }
 
 .content-image {
   width: 80%;
+  max-width: 100%;
+  height: auto;
   border: 1px solid var(--text-color-alt);
   padding: 1ch;
   margin: calc(var(--line-height) * 2) 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 .content-section ul,
@@ -609,6 +618,30 @@ hr {
     grid-column: 1;
     grid-row: 4;
     padding: 1.5ch;
+  }
+
+  /* CV & Content Density Improvements */
+  .content-section ul,
+  .content-section ol {
+    padding-left: 2ch;
+    margin-left: 0;
+    margin-top: calc(var(--line-height) * 0.4);
+    margin-bottom: calc(var(--line-height) * 0.8);
+  }
+
+  .content-section li {
+    margin-bottom: 0.3rem;
+    line-height: 1.4;
+  }
+
+  .content-section h2 {
+    margin-top: calc(var(--line-height) * 1.5);
+    margin-bottom: calc(var(--line-height) * 0.6);
+  }
+
+  .content-section h3 {
+    margin-top: calc(var(--line-height) * 1.2);
+    margin-bottom: calc(var(--line-height) * 0.4);
   }
 }
 
