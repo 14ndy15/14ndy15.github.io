@@ -1,11 +1,11 @@
 ---
 title: "BGP Maximum-Prefix Limits at SEE 14"
 short_title: "SEE 14: BGP Max Prefix"
-date: 2026-04-01
+date: 2026-04-21
 event: "SEE 14 Meeting"
 location: "Belgrade, Serbia 🇷🇸"
 link: "https://pretalx.ripe.net/see-14/talk/3PHMTW/"
-# TODO(owner): Confirm exact date in April 2026 for SEE 14
+# TODO(owner): SEE 14 ran 21–22 April 2026 (podium photo); confirm which day the talk was
 ---
 
 TL;DR: I talked about BGP at SEE 14 in Belgrade. 🇷🇸 
@@ -25,6 +25,12 @@ It would be great to revisit how this is configured and allow dynamic negotiatio
 **On the social side:** familiar faces and new ones. I tried to learn the traditional dance, Kolo (total fail 🫠 from my part, maybe next time). It is always crazy how a conversation that starts with "nice presentation, I wonder if you looked at ..." extends to completely unpredictable topics.
 
 Although it was just a few days, Belgrade is a very nice city ☺️. Check out the sunset ☀️ and the images below.
+
+{{< img class="teaser-image" src="img/1777290257460.jpeg" alt="Presenting at the SEE 14 podium in Belgrade" >}}
+
+{{< img class="teaser-image" src="img/1777290254051.jpeg" alt="Standing in front of the SEE 14 South East Europe Meeting backdrop in Belgrade" >}}
+
+{{< img class="teaser-image photo-portrait" src="img/1777290254328.jpeg" alt="Sunset over the river in Belgrade" >}}
 
 ## Resources
 

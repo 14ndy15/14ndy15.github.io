@@ -330,6 +330,10 @@ img {
   height: auto;
 }
 
+.photo-portrait {
+  width: 45%;
+}
+
 .content-section ul,
 .content-section ol {
   padding-left: 3ch;
