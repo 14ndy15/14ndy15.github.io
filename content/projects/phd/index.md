@@ -73,7 +73,6 @@ Mobile networks play a fundamental role in modern society while generating vast 
 ## Resources
 
 - **Full Thesis:** [PhD Thesis (PDF) — IMDEA Networks dSpace](https://dspace.networks.imdea.org/bitstream/handle/20.500.12761/1991/PhD_Thesis_Orlando.pdf?sequence=1&isAllowed=y) — Complete dissertation with all chapters, figures, and references
-- **Source & Figures:** [LaTeX Sources](phd-defense/) — Complete thesis source code and all figures
 
 ## Related Projects
 

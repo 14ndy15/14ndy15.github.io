@@ -1,6 +1,6 @@
 ---
-title: "Political Orientation and Mobile App Consumption: A Large-Scale Network Data Study"
-short_title: "Political Orientation & Digital Consumption"
+title: "Digital Consumption and Political Alignment: Evidence from Mobile Data Across Two European Elections in France"
+short_title: "Digital Consumption & Elections"
 date: 2024-12-01
 ---
 

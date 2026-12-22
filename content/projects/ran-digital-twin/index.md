@@ -67,9 +67,8 @@ We implemented four increasingly complex test scenarios using a major European o
 ## Resources
 
 **Papers & Workshop Presentations:**
-- [Full Paper](/papers/DigitalTwin_Paper_MobicomWorkshop2026.pdf) — Complete technical paper submitted to MobiCom 2026 Workshop on Digital Twins
-- [Demo Paper](/papers/DigitalTwin_Demo_MobicomWorkshop2026.pdf) — Demo paper describing the rApp enabler for Ericsson EIAP
-- [Source Code & Details](paper/) — Complete LaTeX sources with figures and datasets
+- [Paper (PDF)](/papers/DigitalTwin_Paper_MobicomWorkshop2026.pdf), DOI `10.1145/3842434.3844961`
+- [Demo (PDF)](/papers/DigitalTwin_Demo_MobicomWorkshop2026.pdf), DOI `10.1145/3842434.3844964`
 
 **Deployment:**
 - **Public Instance:** https://digitaltwin.netai.tech/ (credentials available upon request) <!-- TODO(owner): confirm Net AI is OK listing this publicly -->
