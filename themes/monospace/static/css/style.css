@@ -452,6 +452,15 @@ hr {
     margin-bottom: calc(var(--line-height) * 1.5);
   }
 
+  .social-links a {
+    padding: 0.5ch 0.75ch;
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
   /* Hamburger Menu */
   .hamburger-btn {
     display: block;
@@ -464,6 +473,9 @@ hr {
   /* Navigation Tree - Directory Style */
   .nav-tree {
     width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
   }
 
   .nav-tree.mobile-hidden {
@@ -602,10 +614,28 @@ hr {
 
 @media (max-width: 480px) {
   :root {
-    font-size: 14px;
+    font-size: 15px;
   }
+
   body {
     padding: var(--line-height) 1ch;
     gap: 0;
+  }
+
+  .profile-pic {
+    width: 6ch;
+    height: 6ch;
+  }
+
+  h1, h2, h3 {
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
+  }
+
+  .main-content {
+    padding: 0 1ch;
+  }
+
+  .teaser-image {
+    margin: 1rem 0;
   }
 }
