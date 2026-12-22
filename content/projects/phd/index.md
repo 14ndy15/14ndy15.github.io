@@ -1,9 +1,9 @@
 ---
 title: "PhD Defense: Understanding Societal Phenomena and Network Operations with Mobile Metadata"
 short_title: "PhD Defense (Cum Laude)"
-date: 2025-07-01
+date: 2025-07-28
 event: "PhD Defense"
-location: "Carlos III University, Madrid"
+location: "Universidad Carlos III de Madrid"
 ---
 
 {{< img class="teaser-image" src="/img/phd-defense-teaser.jpg" alt="PhD Defense - IMDEA Networks Madrid" >}}
