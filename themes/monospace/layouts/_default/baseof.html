@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <meta name="description" content="{{ .Param "description" }}" />
   <title>{{ .Title }} | {{ .Site.Title }}</title>
+  <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}" />
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}" />
+  <meta property="og:description" content="{{ .Param "description" }}" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  <meta property="og:image" content="{{ "img/profile.png" | absURL }}" />
   <link rel="stylesheet" href="{{ .Site.BaseURL }}css/style.css" />
 </head>
 <body>
