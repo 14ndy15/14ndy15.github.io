@@ -1,9 +1,9 @@
 ---
 title: "What Happens When You Overshare? A Look Into the BGP Maximum-Prefix Feature"
 short_title: "RIPE 91"
-date: 2025-05-01
+date: 2025-10-22
 event: "RIPE 91 Meeting"
-location: "Dublin, Ireland"
+location: "Bucharest, Romania"
 ---
 
 ## Talk Overview

@@ -1,9 +1,9 @@
 ---
-title: "The Role of Generative AI in Networking"
-short_title: "GenAI + Networking"
-date: 2026-01-15
-event: "GenAI in Networking Workshop"
-location: "Paris, France"
+title: "Agentic AI in Telecom Networks: State & Directions"
+short_title: "Agentic AI in Telecom"
+date: 2026-06-01
+event: "Workshop on the Role of Generative AI in Networking"
+location: "The University of Chicago John W. Boyer Center, Paris, France"
 ---
 
 {{< img class="teaser-image" src="/img/genai-paris-teaser.jpg" alt="GenAI in Networking Workshop - Paris" >}}

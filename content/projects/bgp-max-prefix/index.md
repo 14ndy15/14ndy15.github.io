@@ -23,9 +23,13 @@ We conducted the first large-scale measurement study of BGP maximum-prefix limit
 
 ## Resources
 
-- **Paper**: [The Circuit Breaker That Cried Wolf: Measuring BGP Maximum-Prefix Exceedance and Connectivity Impact](https://doi.org/10.1145/...) — ACM IMC 2026
-- **Talk**: [SEE 14: BGP Maximum-Prefix Limits](/talks/see-14/) (Belgrade, April 2026) and [RIPE 91 Routing Working Group](/talks/ripe-91/) (Bucharest, October 2025)
-- **Authors**: Orlando E. Martínez-Durive
+- **Paper**: [The Circuit Breaker That Cried Wolf: Measuring BGP Maximum-Prefix Exceedance and Connectivity Impact](https://doi.org/10.1145/3777912.3839785) — ACM IMC 2026 (DOI: 10.1145/3777912.3839785)
+- **Code**: [max-prefix-limit-bgp](https://github.com/nds-group/max-prefix-limit-bgp) — NDS Group GitHub
+- **Talks**:
+  - [SEE 14: BGP Maximum-Prefix Limits](/talks/see-14/) (Belgrade, April 2026)
+  - [RIPE 91 Routing Working Group](/talks/ripe-91/) (Bucharest, October 2025)
+  - NANOG 99 (Boston, February 2027) — *presented by co-author Antonis Chariton*
+- **Authors**: Orlando E. Martínez-Durive, Antonis Chariton (Cisco ThousandEyes), Marco Fiore (IMDEA Networks / Net AI)
 
 ## Key Takeaway
 

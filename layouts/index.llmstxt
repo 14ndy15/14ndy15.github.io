@@ -1,15 +1,15 @@
 # {{ .Site.Title }}
 
-> {{ .Site.Params.title }} at IMDEA Networks and NetAI
+> {{ .Site.Params.title }}
 
 ## About
 
 {{ .Content | plainify }}
 
-## Research
+## Projects
 
-{{ range where .Site.RegularPages "Section" "research" }}
-- **{{ .Title }}** ({{ .Params.conference }}, {{ .Date.Format "January 2006" }})
+{{ range where .Site.RegularPages "Section" "projects" }}
+- **{{ .Title }}** ({{ .Params.event }}, {{ .Date.Format "January 2006" }})
   {{ .Summary | plainify }}
   Link: {{ .Permalink }}
 {{ end }}

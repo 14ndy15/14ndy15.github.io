@@ -19,3 +19,15 @@ resources/
 # Environment
 .env
 .env.local
+
+# Paper sources (unpublished drafts, comments, figures)
+content/**/*.tex
+content/**/*.bib
+content/**/*.cls
+content/**/*.bst
+content/**/sections/
+content/**/old_text/
+content/**/images/
+content/**/paper/
+content/**/demo/
+content/**/bak/

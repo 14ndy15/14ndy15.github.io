@@ -1,10 +1,11 @@
 ---
 title: "BGP Maximum-Prefix Limits at SEE 14"
 short_title: "SEE 14: BGP Max Prefix"
-date: 2025-10-01
+date: 2026-04-01
 event: "SEE 14 Meeting"
 location: "Belgrade, Serbia 🇷🇸"
-link: "https://www.ripe.org/participate/meetings/ripe-91"
+link: "https://pretalx.ripe.net/see-14/talk/3PHMTW/"
+# TODO(owner): Confirm exact date in April 2026 for SEE 14
 weight: 1
 ---
 
