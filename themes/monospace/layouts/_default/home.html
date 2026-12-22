@@ -1,10 +1,7 @@
 {{ define "main" }}
-<div class="content-header">
-  <h1>Home</h1>
-</div>
+<h1 class="visually-hidden">{{ .Site.Params.name }}</h1>
 
-{{ $content := .Content }}
-{{ $parts := split $content "<h2 id=\"news\">News</h2>" }}
+{{ $parts := split .Content "<h2 id=\"news\">News</h2>" }}
 
 <article class="content-section">
   <h2>About</h2>
@@ -14,11 +11,20 @@
 </article>
 
 {{ if gt (len $parts) 1 }}
+{{ $news := split (index $parts 1) "<h2 id=\"older-news\">Older news</h2>" }}
 <article class="content-section">
   <h2>News</h2>
   <div class="bio">
-    {{ index $parts 1 | safeHTML }}
+    {{ index $news 0 | safeHTML }}
   </div>
+  {{ if gt (len $news) 1 }}
+  <details class="older-news">
+    <summary>Older news</summary>
+    <div class="bio">
+      {{ index $news 1 | safeHTML }}
+    </div>
+  </details>
+  {{ end }}
 </article>
 {{ end }}
 {{ end }}

@@ -302,6 +302,20 @@ a:hover {
   line-height: var(--line-height);
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.older-news summary {
+  cursor: pointer;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--line-height);
+}
 
 .bio p {
   margin-bottom: var(--line-height);
