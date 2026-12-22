@@ -8,12 +8,25 @@ I'm committed to supporting and strengthening the research community through var
 ## Technical Program Committee
 
 - **IEEE INFOCOM 2027**
+- **ACM Internet Measurement Conference (IMC)** — 2027
 - **Passive and Active Measurement Conference (PAM)** — 2025, 2026
-- **ACM Internet Measurement Conference (IMC)** — Shadow TPC 2022, 2025, 2026
+- **1st IEEE Workshop on Quality of Data in Network Telemetry** — 2024
+
+## Shadow TPC
+
+- **ACM Internet Measurement Conference (IMC)** — 2022, 2025, 2026
+
+## Session Chair
+
+- **DNS Session, PAM 2026**
+
+## Working Groups
+
+- **SNS JU Reliable Software Network Working Group** — Representing PAISES-6G (2026 – present)
 
 ## Conference Organization
 
-- **NetMob 2023** — Web Chair & Local Organizer
+- **NetMob 2023** — Web Chair, Local Organizer, and Data Challenge Committee
 - **Passive and Active Measurement Conference (PAM) 2023** — Web Chair & Local Organizer
 
 ## Journal & Workshop Reviews

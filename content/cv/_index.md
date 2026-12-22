@@ -90,6 +90,17 @@ For a complete list, see [Google Scholar](https://scholar.google.com/citations?u
 **2024** — DeepMEND: Reliable and Scalable Network Metadata Geolocation (IEEE SECON)  
 **2023** — France Through the Lens of Mobile Traffic Data (IEEE TMA)
 
+## Honors & Certifications
+
+**Awards**
+- Best Demo Award — ACM DTwin Workshop @ MobiCom 2026 (Austin, TX)
+- ACM GeoDiversity Travel Grant — ACM IMC 2026 (Karlsruhe, Germany)
+- Best Poster Award — NetMob 2025 (Paris, France)
+- RIPE RACI Fellowship — RIPE 91 (Bucharest, Romania)
+
+**Professional Certifications**
+- RIPE NCC BGP Security Associate (December 2025 – December 2028)
+
 ## Community Service
 
 - **Technical Program Committee:** IEEE INFOCOM 2027, PAM 2025/2026, 1st IEEE Workshop on Quality of Data in Network Telemetry (2024)

@@ -13,14 +13,22 @@ Some of my work has appeared in IEEE INFOCOM (x4), ACM IMC (x3), IEEE SECON (x2)
 
 ## News
 
-- **Promoted to Senior Machine Learning Researcher at Net AI** — Since September 2026, working on machine learning solutions for mobile network intelligence. Combining research with industry applications to solve real-world networking challenges.
+- **Paper Accepted at INFOCOM 2027** — "Where Do Users Go? Handover Target Cell Distribution under Energy-Saving Carrier Shutdown" with Telefónica Research, accepted for presentation in Honolulu (May 2027). <!-- TODO(owner): Add IMDEA DSpace link once camera-ready is online (before 9 Jan 2027) -->
 
-- **Papers Accepted at ACM IMC** — Two papers accepted: "Digital Consumption and Political Alignment: Evidence from Mobile Data Across Two European Elections in France" exploring how digital platform usage relates to voting behavior, and "The Circuit Breaker That Cried Wolf" analyzing BGP maximum-prefix limits in production networks. See [Political Orientation](/projects/political-orientation/) and [BGP Max Prefix](/projects/bgp-max-prefix/) for details.
+- **Invited Speaker at Winter School on AI for 6G** — Speaking at the 3rd Winter School on AI for 6G Communications (Las Palmas de Gran Canaria, January 2027) on "From Thresholds to Agents: RAN Energy Saving with O-RAN xApps and Agentic AI".
 
-- **SEE 14 Meeting in Belgrade** — Presented work on BGP Maximum-Prefix Limits and their impact on network stability. [Read more&nbsp;→](/talks/see-14/)
+- **Talk Accepted at NANOG 99** — Presenting at NANOG 99 (Boston, February 2027) on BGP Maximum-Prefix Limits (presented by co-author Antonis Chariton).
 
-- **GenAI + Networking Workshop in Paris** — Explored the role of generative AI and agentic approaches in network automation and operations. [Read more&nbsp;→](/talks/genai-networks/)
+- **Best Demo Award at MobiCom 2026** — Our digital twin work received the Best Demo Award at the ACM DTwin Workshop co-located with MobiCom 2026 (Austin). [Read more&nbsp;→](/projects/ran-digital-twin/)
 
-- **RIPE 91 Meeting in Bucharest** — Presented analysis of BGP maximum-prefix limits and real-world implications for network operators. [Read more&nbsp;→](/talks/ripe-91/)
+- **Promoted to Senior Machine Learning Researcher at Net AI** — Since September 2026, working on machine learning solutions for mobile network intelligence and digital twins.
 
-- **Paper Accepted at INFOCOM 2025** — Our evaluation of RAN sustainability strategies in production networks is now available. [Check it out&nbsp;→](/projects/ran-energy-saving/)
+- **Two Papers at ACM IMC 2026 + Travel Grant** — "Digital Consumption and Political Alignment: Evidence from Mobile Data Across Two European Elections in France" and "The Circuit Breaker That Cried Wolf" (Karlsruhe, October 2026). Honored to receive the ACM GeoDiversity Travel Grant. [Read more&nbsp;→](/projects/political-orientation/) and [BGP Max Prefix&nbsp;→](/projects/bgp-max-prefix/)
+
+- **Plenary Talk at RIPE 93** — Presented "Networks as Sensors: Passive Measurement as a Lens on Society" as a plenary speaker at RIPE 93 (Sofia, October 2026).
+
+- **Guest Article on Internet Society Pulse** — Published "[The BGP Circuit Breaker That Cried Wolf](https://pulse.internetsociety.org/en/blog/2026/11/the-bgp-circuit-breaker-that-cried-wolf/)" on Internet Society Pulse (November 2026).
+
+- **Best Poster Award at NetMob 2025** — Best Poster Award at the NetMob 2025 conference (Paris). [Read more&nbsp;→](/projects/netmob-dataset/)
+
+- **RIPE NCC BGP Security Associate Certification** — Earned RIPE NCC BGP Security Associate certification (December 2025 – December 2028).
