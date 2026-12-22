@@ -28,11 +28,7 @@
     {{ if .Site.Params.social }}
     <div class="social-links">
       {{ range .Site.Params.social }}
-        {{ if eq .name "email" }}
-          <a href="mailto:14ndy15@gmail.com" title="{{ .name }}">{{ .label }}</a>
-        {{ else }}
-          <a href="{{ .url }}" title="{{ .name }}">{{ .label }}</a>
-        {{ end }}
+        <a href="{{ .url }}" title="{{ .name }}">{{ .label }}</a>
       {{ end }}
     </div>
     {{ end }}
