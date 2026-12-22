@@ -2,6 +2,7 @@ baseURL = '/'
 languageCode = 'en-us'
 title = 'Orlando E. Martínez-Durive'
 theme = 'monospace'
+buildFuture = true
 
 [params]
 name = 'Orlando E. Martínez-Durive'

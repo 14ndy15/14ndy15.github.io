@@ -5,7 +5,7 @@
 
 <article class="content-section">
   {{ if .Pages }}
-    {{ range .Pages }}
+    {{ range .Pages.ByDate.Reverse }}
     <div style="margin-bottom: calc(var(--line-height) * 2); padding-bottom: var(--line-height); border-bottom: 1px solid var(--text-color-alt);">
       <h3 style="margin: 0 0 0.5rem 0;">
         <a href="{{ .Permalink }}">{{ .Title }}</a>

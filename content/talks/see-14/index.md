@@ -6,7 +6,6 @@ event: "SEE 14 Meeting"
 location: "Belgrade, Serbia 🇷🇸"
 link: "https://pretalx.ripe.net/see-14/talk/3PHMTW/"
 # TODO(owner): Confirm exact date in April 2026 for SEE 14
-weight: 1
 ---
 
 TL;DR: I talked about BGP at SEE 14 in Belgrade. 🇷🇸 

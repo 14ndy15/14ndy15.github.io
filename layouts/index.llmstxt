@@ -9,7 +9,7 @@
 ## Projects
 
 {{ range where .Site.RegularPages "Section" "projects" }}
-- **{{ .Title }}** ({{ .Params.event }}, {{ .Date.Format "January 2006" }})
+- **{{ .Title }}** ({{ .Date.Format "January 2006" }})
   {{ .Summary | plainify }}
   Link: {{ .Permalink }}
 {{ end }}
@@ -17,7 +17,7 @@
 ## Talks
 
 {{ range where .Site.RegularPages "Section" "talks" }}
-- **{{ .Title }}** ({{ .Params.conference }}, {{ .Date.Format "January 2006" }})
+- **{{ .Title }}** ({{ .Params.event }}, {{ .Date.Format "January 2006" }})
   Link: {{ .Permalink }}
 {{ end }}
 

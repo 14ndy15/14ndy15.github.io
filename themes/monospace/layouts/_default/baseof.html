@@ -55,10 +55,9 @@
             <li>
               <a{{ if or (eq .Section "talks") (hasPrefix .RelPermalink "/talks/") }} style="font-weight: bold;"{{ end }} href="/talks/">Talks</a>
               <ul>
-                <li><a{{ if or (eq .Permalink "/talks/ripe-93/") (hasSuffix .Permalink "/talks/ripe-93/") }} style="font-weight: bold;"{{ end }} href="/talks/ripe-93/">RIPE 93: Networks as Sensors</a></li>
-                <li><a{{ if or (eq .Permalink "/talks/genai-networks/") (hasSuffix .Permalink "/talks/genai-networks/") }} style="font-weight: bold;"{{ end }} href="/talks/genai-networks/">GenAI + Networking</a></li>
-                <li><a{{ if or (eq .Permalink "/talks/see-14/") (hasSuffix .Permalink "/talks/see-14/") }} style="font-weight: bold;"{{ end }} href="/talks/see-14/">SEE 14: BGP Max Prefix</a></li>
-                <li><a{{ if or (eq .Permalink "/talks/ripe-91/") (hasSuffix .Permalink "/talks/ripe-91/") }} style="font-weight: bold;"{{ end }} href="/talks/ripe-91/">RIPE 91</a></li>
+                {{ range (where .Site.RegularPages "Section" "talks").ByDate.Reverse }}
+                <li><a{{ if eq $.RelPermalink .RelPermalink }} style="font-weight: bold;"{{ end }} href="{{ .RelPermalink }}">{{ .Params.short_title | default .Title }}</a></li>
+                {{ end }}
               </ul>
             </li>
             <!-- Teaching -->
