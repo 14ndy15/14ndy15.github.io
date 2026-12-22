@@ -24,6 +24,17 @@ I'm committed to supporting and strengthening the research community through var
 
 - **SNS JU Reliable Software Network Working Group** — Representing PAISES-6G (2026 – present)
 
+## EU Projects
+
+**Current**
+- **6G-AID: AI Training Data Ecosystem for 6G Networks** — SNS JU (grant 101348756), Jan 2027 – Dec 2029. Role: Leading Net AI's participation as a consortium partner. Coordinated by Politecnico di Milano. [Learn more →](https://cordis.europa.eu/project/id/101348756)
+
+- **PAISES-6G: Pioneering AI-Enhanced Secure 6G Services Framework** — SNS JU (grant 101292896), 2026 – 2029. Role: Second contact for Net AI's participation. [Learn more →](https://cordis.europa.eu/project/id/101292896)
+
+**Previous (IMDEA Networks)**
+- **ORIGAMI** — EU (grant 101139270)
+- **NetSense** — Comunidad de Madrid
+
 ## Conference Organization
 
 - **NetMob 2023** — Web Chair, Local Organizer, and Data Challenge Committee

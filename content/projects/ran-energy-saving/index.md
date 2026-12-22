@@ -44,3 +44,8 @@ Our unprecedented insights from production networks reveal:
 - **Paper**: [An Evaluation of RAN Sustainability Strategies in Production Networks](https://doi.org/10.1109/INFOCOM55648.2025.11044549) — IEEE INFOCOM 2025, London, May 2025
 - **Data & Methodology**: Real production network data from European MNO
 - **Authors**: Orlando E. Martínez-Durive (IMDEA Networks & UC3M), José Suárez-Varela (Telefónica Research), Jesús Omaña Iglesias (Telefónica Research), Andra Lutu (Telefónica Research), Marco Fiore (IMDEA Networks)
+
+## Related Work
+
+- **DeepMEND**: [DeepMEND (GitHub)](https://github.com/nds-group/DeepMEND) — Reliable and scalable network metadata geolocation
+- **VoronoiBoost**: [voronoiBoost (GitHub)](https://github.com/nds-group/voronoiBoost) — Data-driven probabilistic spatial mapping

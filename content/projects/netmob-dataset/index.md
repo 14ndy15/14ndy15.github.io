@@ -70,6 +70,7 @@ The NetMob23 dataset enables research on:
 ## Resources
 
 - **Dataset & Challenge**: [NetMob2023 Challenge Platform](https://netmob2023challenge.networks.imdea.org/)
+- **Code & Data**: [netmob2023challenge](https://github.com/nds-group/netmob2023challenge) — NDS Group GitHub repository
 - **Paper**: [The NetMob23 Dataset: A High-resolution Multi-region Service-level Mobile Data Traffic Cartography](https://doi.org/10.48550/arXiv.2305.06933) — arXiv Preprint 2305.06933
 - **Presentation**: IMDEA Networks Annual International Workshop 2023, Madrid, May 2023
 - **Authors**: Orlando E. Martínez-Durive, Sambit Mishra, Cezary Ziemlicki, Stefania Rubrichi, Zbigniew Smoreda, Marco Fiore

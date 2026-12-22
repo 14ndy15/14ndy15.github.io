@@ -54,6 +54,8 @@ This work demonstrates that:
 
 **Paper**: [Digital Consumption and Political Alignment: Evidence from Mobile Data Across Two European Elections in France](https://doi.org/10.1145/3777912.3839827) — ACM Internet Measurement Conference 2026 (IMC '26), Karlsruhe, Germany
 
+**Code & Data**: [digital-consumption-political-alignment-france](https://github.com/nds-group/digital-consumption-political-alignment-france) — NDS Group GitHub repository
+
 **Data & Methods:**
 - Passive mobile network metadata from major French MNO (~31% market share)
 - Dirichlet regression with socioeconomic feature integration
