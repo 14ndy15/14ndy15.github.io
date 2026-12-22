@@ -13,7 +13,7 @@ Some of my work has appeared in IEEE INFOCOM (x4), ACM IMC (x3), IEEE SECON (x2)
 
 ## News
 
-- **Paper Accepted at INFOCOM 2027** — "Where Do Users Go? Handover Target Cell Distribution under Energy-Saving Carrier Shutdown" with Telefónica Research, accepted for presentation in Honolulu (May 2027). <!-- TODO(owner): Add IMDEA DSpace link once camera-ready is online (before 9 Jan 2027) -->
+- **Paper Accepted at INFOCOM 2027** — "Where Do Users Go? Handover Target Cell Distribution under Energy-Saving Carrier Shutdown" with Telefónica Research, accepted for presentation in Honolulu (May 2027). [Read more&nbsp;→](/projects/ran-handover/) <!-- TODO(owner): Add IMDEA DSpace link once camera-ready is online (before 9 Jan 2027) -->
 
 - **Invited Speaker at Winter School on AI for 6G** — Speaking at the 3rd Winter School on AI for 6G Communications (Las Palmas de Gran Canaria, January 2027) on "From Thresholds to Agents: RAN Energy Saving with O-RAN xApps and Agentic AI".
 

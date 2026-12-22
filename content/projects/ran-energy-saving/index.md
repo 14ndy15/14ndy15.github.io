@@ -47,5 +47,6 @@ Our unprecedented insights from production networks reveal:
 
 ## Related Work
 
+- **Where Do Users Go?**: [Handover target cell distribution under energy-saving carrier shutdown](/projects/ran-handover/) — IEEE INFOCOM 2027 (accepted)
 - **DeepMEND**: [DeepMEND (GitHub)](https://github.com/nds-group/DeepMEND) — Reliable and scalable network metadata geolocation
 - **VoronoiBoost**: [voronoiBoost (GitHub)](https://github.com/nds-group/voronoiBoost) — Data-driven probabilistic spatial mapping

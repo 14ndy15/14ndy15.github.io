@@ -83,3 +83,7 @@ The digital twin successfully:
 - Simulates city-scale networks (3,000+ antennas) in 15-minute increments
 - Provides feedback loops for rApp validation before O-RAN deployment
 
+## Related
+
+- [Where Do Users Go? Handover Target Cell Distribution under Energy-Saving Carrier Shutdown](/projects/ran-handover/) — IEEE INFOCOM 2027 (accepted)
+- [RAN Energy Saving (INFOCOM 2025)](/projects/ran-energy-saving/)

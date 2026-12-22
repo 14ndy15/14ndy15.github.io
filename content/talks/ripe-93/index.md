@@ -40,7 +40,7 @@ Mobile networks generate vast amounts of metadata about human behavior. This pre
 
 - **Event:** [RIPE 93 Meeting Programme](https://ripe93.ripe.net/programme/meeting-plan/sessions/134/DLCKAN/)
 - **Related Research:**
-  - [Political Orientation & Digital Consumption](/projects/political-orientation/)
+  - [Digital Consumption & Elections](/projects/political-orientation/)
   - [NetMob Dataset](/projects/netmob-dataset/)
   - [RAN Energy Saving](/projects/ran-energy-saving/)
 

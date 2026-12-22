@@ -42,10 +42,11 @@
             <li>
               <a{{ if or (eq .Section "projects") (hasPrefix .RelPermalink "/projects/") }} style="font-weight: bold;"{{ end }} href="/projects/">Projects</a>
               <ul>
+                <li><a{{ if or (eq .Permalink "/projects/ran-handover/") (hasSuffix .Permalink "/projects/ran-handover/") }} style="font-weight: bold;"{{ end }} href="/projects/ran-handover/">Where Do Users Go?</a></li>
                 <li><a{{ if or (eq .Permalink "/projects/bgp-max-prefix/") (hasSuffix .Permalink "/projects/bgp-max-prefix/") }} style="font-weight: bold;"{{ end }} href="/projects/bgp-max-prefix/">BGP Max Prefix</a></li>
                 <li><a{{ if or (eq .Permalink "/projects/ran-energy-saving/") (hasSuffix .Permalink "/projects/ran-energy-saving/") }} style="font-weight: bold;"{{ end }} href="/projects/ran-energy-saving/">RAN Energy Saving</a></li>
                 <li><a{{ if or (eq .Permalink "/projects/ran-digital-twin/") (hasSuffix .Permalink "/projects/ran-digital-twin/") }} style="font-weight: bold;"{{ end }} href="/projects/ran-digital-twin/">RAN Digital Twin</a></li>
-                <li><a{{ if or (eq .Permalink "/projects/political-orientation/") (hasSuffix .Permalink "/projects/political-orientation/") }} style="font-weight: bold;"{{ end }} href="/projects/political-orientation/">Political Orientation</a></li>
+                <li><a{{ if or (eq .Permalink "/projects/political-orientation/") (hasSuffix .Permalink "/projects/political-orientation/") }} style="font-weight: bold;"{{ end }} href="/projects/political-orientation/">Digital Consumption &amp; Elections</a></li>
                 <li><a{{ if or (eq .Permalink "/projects/netmob-dataset/") (hasSuffix .Permalink "/projects/netmob-dataset/") }} style="font-weight: bold;"{{ end }} href="/projects/netmob-dataset/">NetMob Dataset</a></li>
                 <li><a{{ if or (eq .Permalink "/projects/phd/") (hasSuffix .Permalink "/projects/phd/") }} style="font-weight: bold;"{{ end }} href="/projects/phd/">PhD</a></li>
               </ul>

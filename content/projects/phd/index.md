@@ -79,7 +79,7 @@ Mobile networks play a fundamental role in modern society while generating vast 
 Key research from the thesis is available as individual projects:
 - [BGP Maximum-Prefix Limits](/projects/bgp-max-prefix/) — Network stability analysis
 - [RAN Energy Saving](/projects/ran-energy-saving/) — Sustainability strategies in production networks
-- [Political Orientation & Digital Consumption](/projects/political-orientation/) — Electoral analysis
+- [Digital Consumption & Elections](/projects/political-orientation/) — Electoral analysis
 - [NetMob Dataset](/projects/netmob-dataset/) — Service-level traffic data release
 - [RAN Digital Twin](/projects/ran-digital-twin/) — AI-driven network validation
 
