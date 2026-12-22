@@ -72,7 +72,7 @@ We implemented four increasingly complex test scenarios using a major European o
 - [Source Code & Details](paper/) — Complete LaTeX sources with figures and datasets
 
 **Deployment:**
-- **Public Instance:** https://digitaltwin.netai.tech/ (credentials available upon request)
+- **Public Instance:** https://digitaltwin.netai.tech/ (credentials available upon request) <!-- TODO(owner): confirm Net AI is OK listing this publicly -->
 
 ## Key Findings
 

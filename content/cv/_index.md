@@ -41,9 +41,11 @@ Requirements completed in Jul. 2020; thesis defense delayed by the COVID-19 lock
 - **Visiting Researcher** — Network Science Institute, Boston, MA, United States  
   Research stay (J-1 Exchange Visitor, Northeastern University) while at IMDEA Networks. Examined mobile app consumption and political polarization using large-scale traffic data.
 
-**2023 – 2024**
+**2023**
 - **Teaching Assistant** — Universidad Carlos III de Madrid, Spain  
   Supported ~50 undergraduate students in practical sessions for Access Networks and Shared Media.
+
+**2023 – 2024**
 - **Visiting Researcher** — Telefónica Innovación Digital, Madrid, Spain  
   Research stay while at IMDEA Networks. Measured the impact of energy-saving and carbon-reduction policies in mobile networks, studying trade-offs between energy efficiency and user experience.
 
@@ -103,7 +105,7 @@ For a complete list, see [Google Scholar](https://scholar.google.com/citations?u
 
 ## Community Service
 
-- **Technical Program Committee:** IEEE INFOCOM 2027, PAM 2025/2026, 1st IEEE Workshop on Quality of Data in Network Telemetry (2024)
+- **Technical Program Committee:** IEEE INFOCOM 2027, ACM IMC 2027, PAM 2025/2026, 1st IEEE Workshop on Quality of Data in Network Telemetry (2024)
 - **Shadow TPC:** ACM IMC 2022/2025/2026
 - **Session Chair:** DNS session, PAM 2026
 - **Working Groups:** SNS JU Reliable Software Network WG

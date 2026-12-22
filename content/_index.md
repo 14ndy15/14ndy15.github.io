@@ -29,6 +29,8 @@ Some of my work has appeared in IEEE INFOCOM (x4), ACM IMC (x3), IEEE SECON (x2)
 
 - **Guest Article on Internet Society Pulse** — Published "[The BGP Circuit Breaker That Cried Wolf](https://pulse.internetsociety.org/en/blog/2026/11/the-bgp-circuit-breaker-that-cried-wolf/)" on Internet Society Pulse (November 2026).
 
+- **Press coverage** — Our IMC 2026 study on digital consumption and voting was covered by El País, Phys.org, EurekAlert! and Agencia SINC, among others. [See coverage&nbsp;→](/media/)
+
 - **Best Poster Award at NetMob 2025** — Best Poster Award at the NetMob 2025 conference (Paris) for work on base station metadata geolocation.
 
 - **RIPE NCC BGP Security Associate Certification** — Earned RIPE NCC BGP Security Associate certification (December 2025 – December 2028).
