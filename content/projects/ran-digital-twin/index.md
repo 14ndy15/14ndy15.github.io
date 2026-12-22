@@ -48,7 +48,7 @@ We model two opposing dimensions of network performance:
 
 ### Task 4: Curriculum of Tests
 
-We implemented four increasingly complex test scenarios using a major European operator's deployments in Brussels:
+We implemented four increasingly complex test scenarios using a major European operator's deployment in Brussels:
 
 1. **Single Carrier** (4 antennas, 50% capacity)
 2. **Same-Site** (12 antennas, 41.6% capacity)

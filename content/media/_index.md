@@ -9,9 +9,10 @@ description: Appearances in podcasts, interviews, and media coverage
 
 Our research on how digital platform consumption relates to voting behavior was covered by major media outlets across Europe:
 
-- **El País** (Spain): [TikTok moviliza y Facebook polariza hacia la extrema derecha; así describen las redes nuestro voto](https://elpais.com/tecnologia/2026-11-18/tiktok-moviliza-y-facebook-polariza-hacia-la-extrema-derecha-asi-describen-las-redes-nuestro-voto.html)
-- **Phys.org**: [Research reveals link between digital consumption and political alignment](https://phys.org/news/2026-11-reveals-link-digital-consumption-political.html)
-- **EurekAlert!** (AAAS): [Mobile data reveals relationship between digital consumption and voting](https://www.eurekalert.org/multimedia/1163151)
+- **El País** (Spain, Nov 2026): [article](https://elpais.com/tecnologia/2026-11-18/tiktok-moviliza-y-facebook-polariza-hacia-la-extrema-derecha-asi-describen-las-redes-nuestro-voto.html)
+- **Phys.org** (Nov 2026): [article](https://phys.org/news/2026-11-reveals-link-digital-consumption-political.html)
+- **EurekAlert! (AAAS)** (Nov 2026): [article](https://www.eurekalert.org/multimedia/1163151)
+- **Agencia SINC** (Spain, Nov 2026): [article](https://www.agenciasinc.es/Noticias/el-tipo-de-contenido-y-redes-sociales-que-se-consumen-influye-en-el-voto)
 - [See full press coverage →](/projects/political-orientation/)
 
 ## Guest Articles

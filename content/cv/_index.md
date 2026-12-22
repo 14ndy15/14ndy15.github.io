@@ -63,7 +63,7 @@ Requirements completed in Jul. 2020; thesis defense delayed by the COVID-19 lock
 - **Research & Teaching Assistant** — University of Havana, Cuba  
   Developed and maintained software for human mobility analysis based on Call Detail Records. Supported students across computational methods, probability, statistics, algebra, and numerical methods.
 - **Full-Stack Developer** — Taxi Drivers Cuba, Havana, Cuba (freelance)  
-  Developed web applications for the ride-sharing platform.
+  Developed and maintained the company website. Implemented an online booking system and integrated PayPal API.
 
 ## Technical Skills
 
