@@ -61,3 +61,16 @@ This work demonstrates that:
 - Dirichlet regression with socioeconomic feature integration
 - Service-level traffic analysis (10+ platforms per user)
 - Scope: 2019 & 2024 European Parliamentary elections across metropolitan France
+
+## Press Coverage
+
+Our study on how digital platform consumption relates to voting behavior received widespread media coverage:
+
+**Featured Coverage**
+- **El País**: [TikTok moviliza y Facebook polariza hacia la extrema derecha; así describen las redes nuestro voto](https://elpais.com/tecnologia/2026-11-18/tiktok-moviliza-y-facebook-polariza-hacia-la-extrema-derecha-asi-describen-las-redes-nuestro-voto.html) — Spanish major newspaper
+- **Phys.org**: [Research reveals link between digital consumption and political alignment](https://phys.org/news/2026-11-reveals-link-digital-consumption-political.html)
+- **EurekAlert! (AAAS)**: [Mobile data reveals relationship between digital consumption and voting](https://www.eurekalert.org/multimedia/1163151)
+- **Agencia SINC**: [El tipo de contenido y redes sociales que se consumen influye en el voto](https://www.agenciasinc.es/Noticias/el-tipo-de-contenido-y-redes-sociales-que-se-consumen-influye-en-el-voto)
+
+**Additional Coverage**
+- [The Objective](https://theobjective.com/espana/politica/2026-11-23/contenido-redes-sociales-voto-influencia/) • [madri+d](https://www.madrimasd.org/notiweb/noticias/un-nuevo-estudio-revela-creciente-relacion-entre-consumo-digital-las-preferencias-politicas) • [La Voz de Madrid](https://lavozmadrid.es/en/madrid-capital/madrid/digital-consumption-increasingly-correlates-with-political-vote-study-reveals/) • [Escudo Digital](https://www.escudodigital.com/tecnologia/dime-que-aplicaciones-utilizas-y-te-dire-como-votas.html) • [La Ecuación Digital](https://www.laecuaciondigital.com/tecnologias/analitica-de-datos/imdea-trafico-movil-modelos-voto-municipal/) • [Zona Movilidad](https://www.zonamovilidad.es/uso-aplicaciones-mejora-modelos-voto-francia-refuerza-relacion-consumo-digital) • [Mundiario](https://www.mundiario.com/tecnologia-ciencia/que-red-social-utilizan-votantes-extrema-derecha-cual-moviliza-mas-electores/20261118121127453555.html) • [Más Información](https://massinformacion.com.mx/las-redes-sociales-nuevas-protagonistas-electorales/)

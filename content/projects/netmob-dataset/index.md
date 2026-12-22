@@ -6,47 +6,47 @@ date: 2023-05-01
 
 ## Motivation
 
-Understanding mobile network behavior at fine granularity—across multiple regions and service types—is essential for network research, optimization, and planning. Yet **comprehensive, high-resolution datasets capturing service-level traffic are scarce**. 
+Understanding mobile network behavior at fine-grained spatial and service-level granularity across multiple regions is essential for network research, demand prediction, and optimization. Yet **comprehensive, production-grade datasets providing service-level traffic visibility at fine spatial resolution are exceptionally rare**.
 
-Most available datasets focus on:
-- Aggregate traffic (not service-level breakdown)
-- Single regions only
-- Coarse temporal resolution (hourly or daily)
-- Limited service categories
+Most available datasets are limited to:
+- Aggregate (non-service-level) traffic
+- Single regions or operators only
+- Coarse spatial resolution (city or region level)
+- Limited temporal or service-level granularity
 
-This gap limits research on network traffic characterization, demand prediction, and service-aware optimization.
+This gap has restricted research on spatial traffic characterization, urban dynamics analysis, and service-aware network optimization.
 
 ## Dataset Overview
 
-**NetMob23** provides unprecedented visibility into mobile network traffic with:
+**NetMob23** provides unprecedented visibility into mobile network traffic across French metropolitan areas with:
 
-- **Multi-region coverage**: Multiple European regions with diverse urban/suburban/rural characteristics
-- **Service-level granularity**: Traffic broken down by service category (social media, streaming, messaging, news, etc.)
-- **High temporal resolution**: 15-minute traffic samples
-- **Production-grade data**: From operational Mobile Network Operator(s)
-- **Spatial resolution**: Cell-level traffic characterization
+- **Geographic scope**: 20 metropolitan areas across France (urban, suburban, and peripheral zones)
+- **Service-level breakdown**: Traffic from 68 distinct mobile services (social media, messaging, streaming, browsing, etc.)
+- **Spatial granularity**: 100×100 meter tiles enabling fine-grained urban-level analysis
+- **Temporal coverage**: 77 consecutive days in 2019, capturing seasonal and weekly patterns
+- **Production data**: Real network traffic from a major European Mobile Network Operator
+- **Reproducibility**: Open dataset enabling reproducible research and benchmarking
 
 ### Key Characteristics
 
-**Scope:**
-- Multiple geographical regions (urban, suburban, rural areas)
-- Diverse user populations and traffic patterns
-- Hundreds of base stations and sectors per region
+**Geographic & Spatial:**
+- 20 French metropolitan areas with diverse characteristics
+- 100×100 m spatial resolution for urban-scale analysis
+- Covers urban centers, suburban areas, and peripheral zones
 
-**Traffic Categories:**
-- Social media (Facebook, Twitter, Instagram, TikTok, etc.)
-- Video streaming (Netflix, YouTube, etc.)
-- Messaging (WhatsApp, Telegram, etc.)
-- News and information platforms
-- Gaming services
-- Cloud services
-- Web browsing
-- And more...
+**Service Coverage:**
+- 68 mobile services across all major categories:
+  - Social media & messaging (Facebook, WhatsApp, Telegram, Twitter, Instagram, TikTok, Snapchat, etc.)
+  - Video streaming (YouTube, Netflix, etc.)
+  - Web browsing and search
+  - News and information
+  - Cloud services
+  - And 50+ additional services
 
-**Temporal Coverage:**
-- Extended observation period capturing seasonal and weekly patterns
-- 15-minute granularity enabling study of traffic dynamics
-- Complete time series with minimal gaps
+**Temporal Characteristics:**
+- 77 consecutive days of observation (2019)
+- <!-- TODO(owner): Confirm temporal resolution (minutes/5-minutes/15-minutes) -->
+- Complete coverage capturing daily and weekly patterns
 
 ## Research Applications
 
